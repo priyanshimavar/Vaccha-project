@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Language to Speech</title>
+  <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Sign Language to Speech</h1>
+    <div class="toggle" onclick="toggleTheme()">🌙</div>
+  </header>
+  
+  <main>
+    <div class="card">
+      <h2>Webcam Feed</h2>
+      <div class="video-container">
+        <video id="webcam" autoplay playsinline></video>
+        <canvas id="overlay"></canvas>
+      </div>
+    </div>
+    
+    <div class="card">
+      <h2>Detected Text</h2>
+      <div id="outputText">Waiting for sign input...</div>
+      <button onclick="speakText()">🔊 Speak</button>
+    </div>
+  </main>
+  
+  <footer>
+    <p>Accessibility Project • Modern UI</p>
+  </footer>
+  <script src="../static/script.js"></script>
+</body>
+</html>

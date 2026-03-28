@@ -112,4 +112,4 @@ def extract_features(image_bytes, detector):
     # Combine everything into the exact 17-feature array the Kaggle dataset uses
     final_ai_features = [both_hands_flag] + hand_features["Left"] + hand_features["Right"]
     
-    return final_ai_features, ui_landmarksssss
+    return final_ai_features, ui_landmarks
